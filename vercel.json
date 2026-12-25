@@ -1,8 +1,9 @@
 {
-    "rewrites": [
-        {
-            "source": "/(.*)",
-            "destination": "/"
-        }
-    ]
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://kandarpgajjar.com/",
+      "permanent": false
+    }
+  ]
 }
